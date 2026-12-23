@@ -83,3 +83,5 @@ See `rika/prompts.py` for all extraction, atomization, routing, relation, and ev
 ## License
 
 This project is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE) for details.
+
+Thanks to [The Shop (`the-shop/mitnc`)](https://github.com/the-shop/mitnc) for creating and publishing the MITNC-1.0 license.
