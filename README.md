@@ -62,10 +62,6 @@ For online continual learning loops, implement `TaskSolver.solve(task, knowledge
 5. **Evidence Accumulation & Forgetting** — Each trajectory contributes at most one signed unit (`+1` / `-1`) per canonical claim, with sequential per-batch upper capping (`immediate_max_score`, `deferred_max_score`). Support propagates upward through entailment; opposition requires a freshly grounded contradictory claim. Claims below threshold for `forgetting_window` consecutive batches are forgotten.
 6. **Transactional State & Checkpoints** — Updates commit atomically in memory only after full validation, and `state.json` is written atomically.
 
-## Customizing Prompts
-
-See `rika/prompts.py` for all extraction, atomization, routing, relation, and evidence prompts. Because different models can interpret the same instructions differently, you may want to customize these prompts (for example, by adding few-shot examples) for your target model or domain.
-
 ## Project Structure
 
 | File | Description |
